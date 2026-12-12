@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Background rounded square -->
+    <path
+        android:fillColor="#161920"
+        android:pathData="M24,6 L84,6 A18,18 0 0,1 102,24 L102,84 A18,18 0 0,1 84,102 L24,102 A18,18 0 0,1 6,84 L6,24 A18,18 0 0,1 24,6 Z" />
+    <!-- Charging case body -->
+    <path
+        android:fillColor="#2D3340"
+        android:pathData="M26,42 L82,42 A10,10 0 0,1 92,52 L92,76 A14,14 0 0,1 78,90 L30,90 A14,14 0 0,1 16,76 L16,52 A10,10 0 0,1 26,42 Z" />
+    <!-- Open lid shadow -->
+    <path
+        android:fillColor="#232833"
+        android:pathData="M22,20 L86,20 A8,8 0 0,1 92,28 L92,40 L16,40 L16,28 A8,8 0 0,1 22,20 Z" />
+    <!-- Left earbud -->
+    <path
+        android:fillColor="#F1F5F9"
+        android:pathData="M34,26 A8,8 0 1,1 46,34 L45,56 A3,3 0 0,1 39,56 L38,40 A8,8 0 0,1 34,26 Z" />
+    <!-- Right earbud -->
+    <path
+        android:fillColor="#F1F5F9"
+        android:pathData="M62,34 A8,8 0 1,1 74,26 A8,8 0 0,1 70,40 L69,56 A3,3 0 0,1 63,56 Z" />
+    <!-- Oraimo green LED dot -->
+    <path
+        android:fillColor="#6CC24A"
+        android:pathData="M54,67 A3.5,3.5 0 1,1 54,74 A3.5,3.5 0 1,1 54,67 Z" />
+</vector>

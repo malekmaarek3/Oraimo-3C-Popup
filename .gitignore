@@ -1,0 +1,20 @@
+# Local build & toolchain artifacts
+.toolchain/
+build/
+build_frames/
+build_anim_*/
+
+# Signing keys (never commit private keystores!)
+*.keystore
+*.jks
+
+# Local helper extraction scripts
+extract_anim.py
+extract_both_anims.py
+
+# Compiled APK (attach via GitHub Releases if desired, or build with build-apk.ps1)
+*.apk
+*.idsig
+
+# Personal WhatsApp media
+WhatsApp*
